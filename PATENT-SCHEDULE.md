@@ -1,4 +1,4 @@
-# Patent Schedule (GGL Part P)
+# Patent Schedule (Proof Protocol License 1.0 Part P)
 
 Covered Work: PP-SPEC-057: Proof of Efficacy Mapping to the EU Digital Operational Resilience Act (DORA), version 0.1.0
 Schedule version: 1, published 2026-10-12
