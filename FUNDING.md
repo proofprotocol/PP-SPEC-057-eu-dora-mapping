@@ -1,7 +1,7 @@
 # Funding Disclosure
 
 Work: PP-SPEC-057: Proof of Efficacy Mapping to the EU Digital Operational Resilience Act (DORA)
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
